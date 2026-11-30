@@ -1,0 +1,38 @@
+```gitignore
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Environment variables (API keys, secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+
+# Testing
+coverage/
+
+# Vercel
+.vercel/
+```

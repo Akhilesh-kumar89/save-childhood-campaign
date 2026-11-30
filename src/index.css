@@ -1,0 +1,13 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body { @apply bg-white text-navy font-sans antialiased overflow-x-hidden text-base leading-relaxed sm:text-[17px]; }
+.dark body { @apply bg-[#0b1226] text-slate-100; }
+h1,h2,h3 { @apply font-head font-extrabold leading-snug tracking-tight; }
+@layer components {
+  .card { @apply rounded-3xl bg-white p-6 shadow-xl shadow-slate-200/70 ring-1 ring-slate-100 transition duration-300 hover:-translate-y-1 hover:shadow-2xl dark:bg-[#141d3a] dark:shadow-none dark:ring-white/10; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition focus:outline-none focus-visible:ring-4 focus-visible:ring-saffron/50; }
+  .btn-primary { @apply btn bg-gradient-to-r from-crimson to-emerald-500 text-white shadow-lg shadow-crimson/30 hover:-translate-y-0.5 hover:shadow-xl; }
+  .btn-ghost { @apply btn border-2 border-navy/15 bg-white hover:border-crimson hover:text-crimson dark:bg-transparent dark:border-white/20; }
+  .input { @apply w-full rounded-xl border border-navy/15 bg-white px-4 py-3 outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/20 dark:bg-[#0b1226] dark:border-white/15; }
+  .section { @apply mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20; }
+}
